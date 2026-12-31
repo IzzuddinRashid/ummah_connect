@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "839670029805",
+    "project_id": "ummahconnect-5a011",
+    "storage_bucket": "ummahconnect-5a011.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:839670029805:android:5581c510a40dfd79e55be4",
+        "android_client_info": {
+          "package_name": "com.example.ummah_connect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBClAXcO0ftcegx_5TzlvDQ4Lj5a_hVTVo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
