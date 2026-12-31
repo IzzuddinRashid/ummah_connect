@@ -26,6 +26,16 @@ class _EventListScreenState extends State<EventListScreen> {
         title: const Text('UmmahConnect'),
         actions: [
           IconButton(
+            tooltip: 'Announcements',
+            icon: const Icon(Icons.campaign),
+            onPressed: () => context.pushNamed('announcements'),
+          ),
+          IconButton(
+            tooltip: 'My RSVPs',
+            icon: const Icon(Icons.event_available),
+            onPressed: () => context.pushNamed('myRsvps'),
+          ),
+          IconButton(
             tooltip: 'Profile',
             icon: const Icon(Icons.person),
             onPressed: () => context.pushNamed('profile'),

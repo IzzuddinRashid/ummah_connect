@@ -6,6 +6,7 @@ import 'package:provider/provider.dart';
 import '../../models/event.dart';
 import '../../providers/app_auth.dart';
 import '../../services/event_service.dart';
+import '../../widgets/rsvp_button.dart';
 
 class EventDetailScreen extends StatefulWidget {
   const EventDetailScreen({super.key, required this.id});
@@ -84,6 +85,8 @@ class _EventDetailScreenState extends State<EventDetailScreen> {
                 title: Text('${e.rsvpCount} of ${e.capacity} places taken'),
               ),
               Text(e.description),
+              const SizedBox(height: 24),
+              RsvpButton(event: e),
             ],
           );
         },

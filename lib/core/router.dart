@@ -1,6 +1,8 @@
 import 'package:go_router/go_router.dart';
 
 import '../providers/app_auth.dart';
+import '../screens/announcements/announcements_screen.dart';
+import '../screens/rsvp/my_rsvps_screen.dart';
 import '../screens/auth/login_screen.dart';
 import '../screens/auth/register_screen.dart';
 import '../screens/events/event_detail_screen.dart';
@@ -18,6 +20,8 @@ GoRouter createRouter(AppAuth auth) {
       return onAuthPage ? '/' : null;
     },
     routes: [
+      GoRoute(path: '/my-rsvps', name: 'myRsvps', builder: (c, s) => const MyRsvpsScreen()),
+      GoRoute(path: '/announcements', name: 'announcements', builder: (c, s) => const AnnouncementsScreen()),
       GoRoute(path: '/', name: 'events', builder: (c, s) => const EventListScreen()),
       GoRoute(path: '/profile', name: 'profile', builder: (c, s) => const HomeScreen()),
       GoRoute(path: '/login', name: 'login', builder: (c, s) => const LoginScreen()),
