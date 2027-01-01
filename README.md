@@ -18,6 +18,24 @@
 # 5. Target Users:
   This app targets mosque's staffs and local community of the mosque for easier communication or feedback between each other.
 
+## 9. Data Model
+
+The Entity Relationship Diagram (ERD) illustrates the relationships between users, events, RSVPs and announcements.
+
+![Ummah Connect ERD](diagrams/ummah_connect_erd.png)
+
+## 10. Flowchart / Sequence Diagram
+
+The following flowchart illustrates the main application flow, including user authentication, event browsing, event registration, RSVP management and announcement management.
+
+![Ummah Connect Flowchart](diagrams/ummah_connect_flowchart.png)
+
+## 11. References
+
+Dart. (2026, August 24). *Dart documentation*. https://dart.dev/guides
+
+Flutter. (2026, November 17). *Flutter documentation*. https://docs.flutter.dev/
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
